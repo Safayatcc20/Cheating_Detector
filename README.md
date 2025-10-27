@@ -2,6 +2,7 @@
 
 ## Description
 Detects people in a video and flags "Cheating BF or GF" if two people are very close. Uses YOLOv8 and OpenCV.
+This project demonstrates basic object detection, computer vision, and real-time video analysis using Python.
 
 ## Features
 - Detect multiple people
